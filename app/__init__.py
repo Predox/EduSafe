@@ -1,0 +1,1 @@
+"""EduSafe Mock application package."""

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EduSafe Mock</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main id="app" class="shell">
+      <section class="login-panel" aria-labelledby="login-title">
+        <div>
+          <p class="eyebrow">EduSafe Mock</p>
+          <h1 id="login-title">Acesso acadêmico</h1>
+          <p class="notice">Este sistema é apenas uma simulação. Não insira dados reais.</p>
+        </div>
+
+        <form id="login-form" class="form">
+          <label>
+            Email
+            <input name="email" type="email" value="admin@edusafe.local" required />
+          </label>
+          <label>
+            Senha
+            <input name="password" type="password" value="admin123" required />
+          </label>
+          <button type="submit">Entrar</button>
+          <p id="login-error" class="error" role="alert"></p>
+        </form>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
