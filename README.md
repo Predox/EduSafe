@@ -5,7 +5,7 @@ Sistema web simples para simular uma escola ou faculdade com dados ficticios.
 Aviso exibido no sistema:
 
 ```text
-Este sistema Ã© apenas uma simulaÃ§Ã£o. NÃ£o insira dados reais.
+Este sistema ÃƒÂ© apenas uma simulaÃƒÂ§ÃƒÂ£o. NÃƒÂ£o insira dados reais.
 ```
 
 ## Stack
@@ -92,7 +92,7 @@ pytest
 
 Visualizacao inline do relatorio:
 
-[PDF completo](docs/Relatorio_Pentests_Solucoes_IA_BurpSuite-PJ.pdf)
+[PDF completo](docs/Relatorio_Pentests_Solucoes_IA.pdf)
 
 ### Pagina 1
 
