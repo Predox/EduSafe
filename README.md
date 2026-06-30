@@ -5,7 +5,7 @@ Sistema web simples para simular uma escola ou faculdade com dados ficticios.
 Aviso exibido no sistema:
 
 ```text
-Este sistema é apenas uma simulação. Não insira dados reais.
+Este sistema ÃƒÂ© apenas uma simulaÃƒÂ§ÃƒÂ£o. NÃƒÂ£o insira dados reais.
 ```
 
 ## Stack
@@ -88,3 +88,108 @@ Os testes usam MongoDB em memoria com `mongomock`.
 ```bash
 pytest
 ```
+## PDF
+
+Visualizacao inline do relatorio:
+
+[PDF completo](docs/Relatorio_Pentests_Solucoes_IA.pdf)
+
+### Pagina 1
+
+![Pagina 1 do relatorio](docs/relatorio-pagina-01.png)
+
+### Pagina 2
+
+![Pagina 2 do relatorio](docs/relatorio-pagina-02.png)
+
+### Pagina 3
+
+![Pagina 3 do relatorio](docs/relatorio-pagina-03.png)
+
+### Pagina 4
+
+![Pagina 4 do relatorio](docs/relatorio-pagina-04.png)
+
+### Pagina 5
+
+![Pagina 5 do relatorio](docs/relatorio-pagina-05.png)
+
+### Pagina 6
+
+![Pagina 6 do relatorio](docs/relatorio-pagina-06.png)
+
+### Pagina 7
+
+![Pagina 7 do relatorio](docs/relatorio-pagina-07.png)
+
+### Pagina 8
+
+![Pagina 8 do relatorio](docs/relatorio-pagina-08.png)
+
+### Pagina 9
+
+![Pagina 9 do relatorio](docs/relatorio-pagina-09.png)
+
+### Pagina 10
+
+![Pagina 10 do relatorio](docs/relatorio-pagina-10.png)
+
+### Pagina 11
+
+![Pagina 11 do relatorio](docs/relatorio-pagina-11.png)
+
+### Pagina 12
+
+![Pagina 12 do relatorio](docs/relatorio-pagina-12.png)
+
+### Pagina 13
+
+![Pagina 13 do relatorio](docs/relatorio-pagina-13.png)
+
+### Pagina 14
+
+![Pagina 14 do relatorio](docs/relatorio-pagina-14.png)
+
+### Pagina 15
+
+![Pagina 15 do relatorio](docs/relatorio-pagina-15.png)
+
+### Pagina 16
+
+![Pagina 16 do relatorio](docs/relatorio-pagina-16.png)
+
+### Pagina 17
+
+![Pagina 17 do relatorio](docs/relatorio-pagina-17.png)
+
+### Pagina 18
+
+![Pagina 18 do relatorio](docs/relatorio-pagina-18.png)
+
+### Pagina 19
+
+![Pagina 19 do relatorio](docs/relatorio-pagina-19.png)
+
+### Pagina 20
+
+![Pagina 20 do relatorio](docs/relatorio-pagina-20.png)
+
+### Pagina 21
+
+![Pagina 21 do relatorio](docs/relatorio-pagina-21.png)
+
+### Pagina 22
+
+![Pagina 22 do relatorio](docs/relatorio-pagina-22.png)
+
+### Pagina 23
+
+![Pagina 23 do relatorio](docs/relatorio-pagina-23.png)
+
+### Pagina 24
+
+![Pagina 24 do relatorio](docs/relatorio-pagina-24.png)
+
+### Pagina 25
+
+![Pagina 25 do relatorio](docs/relatorio-pagina-25.png)
